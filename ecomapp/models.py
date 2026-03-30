@@ -5,7 +5,7 @@ class Product(models.Model):
     name = models.CharField(max_length=100)
     description = models.TextField()
     price = models.FloatField()
-    image = models.URLField(max_length=200, blank=True)
+    image = models.URLField( blank=True)
     stock = models.IntegerField()
     category = models.CharField(max_length=200)
     created_at= models.DateTimeField(auto_now_add=True)
